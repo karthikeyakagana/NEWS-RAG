@@ -1,0 +1,22 @@
+[
+  {"id": "S01", "question": "What is a ceasefire?", "expected_route": "STATIC"},
+  {"id": "S02", "question": "What is quantitative easing?", "expected_route": "STATIC"},
+  {"id": "S03", "question": "What does the Federal Reserve do?", "expected_route": "STATIC"},
+  {"id": "S04", "question": "What is a tariff and why do countries use them?", "expected_route": "STATIC"},
+  {"id": "S05", "question": "What is the difference between a bear market and a bull market?", "expected_route": "STATIC"},
+  {"id": "S06", "question": "What is NATO's Article 5?", "expected_route": "STATIC"},
+  {"id": "S07", "question": "What role does the IMF play in the world economy?", "expected_route": "STATIC"},
+  {"id": "S08", "question": "How is a recession usually defined?", "expected_route": "STATIC"},
+  {"id": "S09", "question": "Why do ceasefires often collapse?", "expected_route": "STATIC"},
+  {"id": "S10", "question": "How do oil supply shocks affect inflation?", "expected_route": "STATIC"},
+  {"id": "L01", "question": "What major news happened today?", "expected_route": "LIVE"},
+  {"id": "L02", "question": "What is the latest news about Tesla?", "expected_route": "LIVE"},
+  {"id": "L03", "question": "What happened in the stock market today?", "expected_route": "LIVE"},
+  {"id": "L04", "question": "What did the Federal Reserve decide at its most recent meeting?", "expected_route": "LIVE"},
+  {"id": "L05", "question": "What are the latest developments in US tariff policy?", "expected_route": "LIVE"},
+  {"id": "L06", "question": "What is the current price of gold?", "expected_route": "LIVE"},
+  {"id": "L07", "question": "What is the latest news on AI regulation?", "expected_route": "LIVE"},
+  {"id": "L08", "question": "Are there any ongoing ceasefire negotiations in the news this week?", "expected_route": "LIVE"},
+  {"id": "L09", "question": "What were the biggest stock movers this week?", "expected_route": "LIVE"},
+  {"id": "L10", "question": "What is the latest inflation report showing?", "expected_route": "LIVE"}
+]
